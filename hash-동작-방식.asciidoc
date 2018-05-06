@@ -22,6 +22,7 @@
     등록 방식
 	p->prev = hTable[key]
     hTable[key] = p
+
 2. 찾기
  - 이름으로 키값 획득
  - Key로 hTable의 위치 확인
