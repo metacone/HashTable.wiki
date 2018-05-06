@@ -2,7 +2,6 @@
  - 저장하고자 하는 대상, 이름(char)을 할당
  - 이름으로 키값 획득
   -> 
-    ------------------------
     int c;
     unsigned long hash = 5381;
 	char *str = "NAME";
@@ -14,7 +13,6 @@
  - MemoryPool에서 공간 획득 (address, 자체적으로 index 증가시키면서 배열 공급)
  - 공급받은 공간에 데이터 저장, 이름이나 기록하고 싶은 데이터
  - Link 등록
-    ------------------------
     struct NODE {
     	char data[];
 		NODE *prev;
