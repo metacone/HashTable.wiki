@@ -1,0 +1,7 @@
+Welcome to the HashTable
+
+1. Array Type Hash Code 작성을 목표로 함
+2. 공개된 코드를 활용하여 작성
+3. 향후 프로젝트의 자료 관리에 활용한다
+4. 지원 언어: C#, Cpp
+   - 
