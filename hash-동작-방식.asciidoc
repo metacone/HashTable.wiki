@@ -14,14 +14,14 @@
  - 공급받은 공간에 데이터 저장, 이름이나 기록하고 싶은 데이터
  - Link 등록
 
+    => MemoryPool
     struct NODE {
     	char data[];
 		NODE *prev;
-    } a[20000] => MemoryPool
+    } a[20000]     
 
-    NODE *hTable[MAXTABLE] => Hast Table 등록 공간
-    등록 방식
-	p->prev = hTable[key]
+    NODE *hTable[MAXTABLE] => Hast Table 등록 공간 등록 방식
+    p->prev = hTable[key]
     hTable[key] = p
 
 2. 찾기
