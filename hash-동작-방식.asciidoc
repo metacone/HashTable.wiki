@@ -11,6 +11,7 @@
 		hash = (((hash<<5) + hash) + c) % MAX
 	} 
     return hash%MAX 
+
  - MemoryPool에서 공간 획득 (address, 자체적으로 index 증가시키면서 배열 공급)
  - 공급받은 공간에 데이터 저장, 이름이나 기록하고 싶은 데이터
  - Link 등록
